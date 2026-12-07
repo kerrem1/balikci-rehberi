@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balıkçı Rehberi - Balık Rehberi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>if(localStorage.getItem('tema')==='dark'){document.body.classList.add('dark')}</script>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Balıkçı Rehberi</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+        <li><a href="baliklar.html" class="nav-link active">Balık Rehberi</a></li>
+        <li><a href="ekipman.html" class="nav-link">Ekipman Rehberi</a></li>
+        <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+      <button id="tema-btn" class="tema-btn">Koyu</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <h1>Balık Rehberi</h1>
+        <p>Türkiye sularında avlanabileceğiniz 6 popüler balık türünü tanıyın.</p>
+      </div>
+      <div class="hero-wave">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#f4f8fb"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="fish-section">
+      <div class="fish-grid">
+
+        <article class="fish-card">
+          <div class="fish-image-wrapper">
+            <img src="images/levrek.jpg" alt="Levrek" class="fish-img">
+          </div>
+          <div class="fish-body">
+            <h3 class="fish-name">Levrek</h3>
+            <p class="fish-desc">Türkiye'nin en değerli avcılık balıklarından. Fırsatçı bir avcı olan levrek, kayalık kıyılarda ve haliçlerde yaşar.</p>
+            <dl class="fish-meta">
+              <dt>Yaşam Alanı</dt>
+              <dd>Kayalık kıyılar, haliçler, lagünler</dd>
+              <dt>Avlanma Dönemi</dt>
+              <dd>Ekim – Mart</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="fish-card">
+          <div class="fish-image-wrapper">
+            <img src="images/cipura.jpg" alt="Çipura" class="fish-img">
+          </div>
+          <div class="fish-body">
+            <h3 class="fish-name">Çipura</h3>
+            <p class="fish-desc">Alın kısmındaki altın renkli şeritle tanınan Çipura, Ege ve Akdeniz'in en gözde balığıdır.</p>
+            <dl class="fish-meta">
+              <dt>Yaşam Alanı</dt>
+              <dd>Sığ kumlu ve çakıllı kıyılar</dd>
+              <dt>Avlanma Dönemi</dt>
+              <dd>Eylül – Şubat</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="fish-card">
+          <div class="fish-image-wrapper">
+            <img src="images/lufer.jpg" alt="Lüfer" class="fish-img">
+          </div>
+          <div class="fish-body">
+            <h3 class="fish-name">Lüfer</h3>
+            <p class="fish-desc">Marmara ve İstanbul Boğazı'nın simgesi olan Lüfer, sonbahar göçleriyle kıyıları hareketlendirir.</p>
+            <dl class="fish-meta">
+              <dt>Yaşam Alanı</dt>
+              <dd>Açık deniz, İstanbul Boğazı, Marmara</dd>
+              <dt>Avlanma Dönemi</dt>
+              <dd>Ekim – Aralık</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="fish-card">
+          <div class="fish-image-wrapper">
+            <img src="images/istavrit.jpg" alt="İstavrit" class="fish-img">
+          </div>
+          <div class="fish-body">
+            <h3 class="fish-name">İstavrit</h3>
+            <p class="fish-desc">Küçük ama besleyici olan İstavrit, Karadeniz ve Marmara'da bol bulunan ekonomik bir tür.</p>
+            <dl class="fish-meta">
+              <dt>Yaşam Alanı</dt>
+              <dd>Açık deniz, orta derinlikler</dd>
+              <dt>Avlanma Dönemi</dt>
+              <dd>Eylül – Kasım</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="fish-card">
+          <div class="fish-image-wrapper">
+            <img src="images/palamut.jpg" alt="Palamut" class="fish-img">
+          </div>
+          <div class="fish-body">
+            <h3 class="fish-name">Palamut</h3>
+            <p class="fish-desc">Ton balığı ailesinden olan Palamut, hızlı yüzme kabiliyetiyle avlanması en zevkli balıklardan biridir.</p>
+            <dl class="fish-meta">
+              <dt>Yaşam Alanı</dt>
+              <dd>Açık deniz, İstanbul ve Çanakkale Boğazları</dd>
+              <dt>Avlanma Dönemi</dt>
+              <dd>Ağustos – Kasım</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="fish-card">
+          <div class="fish-image-wrapper">
+            <img src="images/barbun.jpg" alt="Barbun" class="fish-img">
+          </div>
+          <div class="fish-body">
+            <h3 class="fish-name">Barbun</h3>
+            <p class="fish-desc">Kırmızımsı rengi ve zarif görüntüsüyle sofraya renk katan Barbun, kumlu diplerde bıyıklarıyla yem arar.</p>
+            <dl class="fish-meta">
+              <dt>Yaşam Alanı</dt>
+              <dd>Kumlu ve çamurlu dipli kıyılar</dd>
+              <dt>Avlanma Dönemi</dt>
+              <dd>Mayıs – Ekim</dd>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Balıkçı Rehberi. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

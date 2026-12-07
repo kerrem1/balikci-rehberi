@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balıkçı Rehberi - Ana Sayfa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>if(localStorage.getItem('tema')==='dark'){document.body.classList.add('dark')}</script>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Balıkçı Rehberi</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Ana Sayfa</a></li>
+        <li><a href="baliklar.html" class="nav-link">Balık Rehberi</a></li>
+        <li><a href="ekipman.html" class="nav-link">Ekipman Rehberi</a></li>
+        <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+      <button id="tema-btn" class="tema-btn">Koyu</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Balıkçılığa İlk Adım</h1>
+        <p class="hero-subtitle">
+          Balık tutmaya yeni mi başlıyorsun? Balık türlerini tanı,
+          temel ekipmanları öğren ve balıkçılık yolculuğuna doğru başla.
+        </p>
+        <div class="hero-buttons">
+          <a href="baliklar.html" class="btn btn-primary">Balıkları Keşfet</a>
+          <a href="ekipman.html" class="btn btn-outline">Ekipmanları İncele</a>
+        </div>
+      </div>
+      <div class="hero-wave">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#f4f8fb"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="features-header">
+        <h2>Nereden Başlarsın?</h2>
+        <p>Üç adımda balıkçılığa giriş yap</p>
+      </div>
+      <div class="features-grid">
+        <article class="card">
+          <div class="card-icon">B</div>
+          <h3 class="card-title">Balık Rehberi</h3>
+          <p class="card-text">
+            Türkiye'de yaygın 6 balık türünü tanı. Yeni başlayanlar için
+            en kolay avlanan türleri, yaşadıkları yerleri ve mevsimlerini öğren.
+          </p>
+          <a href="baliklar.html" class="card-link">İncele &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">E</div>
+          <h3 class="card-title">Ekipman Rehberi</h3>
+          <p class="card-text">
+            İlk kez ekipman alıyorsan nereden başlayacağını öğren. Kamış,
+            makine, misina ve iğne — 4 temel ekipmanı sade bir dille anlattık.
+          </p>
+          <a href="ekipman.html" class="card-link">İncele &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-icon">İ</div>
+          <h3 class="card-title">Balıkçılık İpuçları</h3>
+          <p class="card-text">
+            Doğru mevsim, doğru saat, doğru yem. Yeni başlayanların
+            en çok merak ettiği sorulara kısa ve pratik yanıtlar.
+          </p>
+          <a href="iletisim.html" class="card-link">Daha Fazla &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="tips-section">
+      <div class="tips-container">
+        <p class="tips-label">Günün İpucu</p>
+        <p id="ipucu-metni" class="tips-text"></p>
+        <button id="ipucu-btn" class="btn-tips">Yeni İpucu</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Balıkçı Rehberi. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

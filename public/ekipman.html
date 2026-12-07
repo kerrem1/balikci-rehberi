@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balıkçı Rehberi - Ekipman Rehberi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>if(localStorage.getItem('tema')==='dark'){document.body.classList.add('dark')}</script>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Balıkçı Rehberi</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+        <li><a href="baliklar.html" class="nav-link">Balık Rehberi</a></li>
+        <li><a href="ekipman.html" class="nav-link active">Ekipman Rehberi</a></li>
+        <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+      <button id="tema-btn" class="tema-btn">Koyu</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <h1>Ekipman Rehberi</h1>
+        <p>Başarılı bir balıkçılık için ihtiyaç duyacağınız 4 temel ekipmanı tanıyın.</p>
+      </div>
+      <div class="hero-wave">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#f4f8fb"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="equip-section">
+      <div class="equip-grid">
+
+        <article class="equip-card">
+          <div class="equip-image-wrapper">
+            <img src="images/ekipman/kamis.jpg" alt="Olta Kamışı" class="equip-img">
+          </div>
+          <div class="equip-body">
+            <h3 class="equip-name">Olta Kamışı</h3>
+            <p class="equip-desc">
+              Avlanma stiline ve hedef balığa göre seçilen karbon veya fiber yapılı ekipman.
+              Uzunluk 2 ile 5 metre arasında değişir; kısa kamışlar hassasiyet, uzun kamışlar menzil sağlar.
+            </p>
+            <div class="equip-use">
+              <span class="use-label">Ne İşe Yarar?</span>
+              <p class="use-text">Yemi veya yapay yemi hedef noktaya fırlatmak ve oltayı hassas şekilde kontrol etmek için kullanılır.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="equip-card">
+          <div class="equip-image-wrapper">
+            <img src="images/ekipman/makine.jpg" alt="Olta Makinesi" class="equip-img">
+          </div>
+          <div class="equip-body">
+            <h3 class="equip-name">Olta Makinesi</h3>
+            <p class="equip-desc">
+              Misinanın sarıldığı, fırlatma ve geri çekme işlemlerini sağlayan mekanik ekipman.
+              Spin ve yatay (baitcasting) olmak üzere iki ana modeli vardır.
+            </p>
+            <div class="equip-use">
+              <span class="use-label">Ne İşe Yarar?</span>
+              <p class="use-text">Misina uzunluğunu düzenler; ayarlanabilir fren (drag) sistemiyle balığın direncine karşı misinanın kopmasını önler.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="equip-card">
+          <div class="equip-image-wrapper">
+            <img src="images/ekipman/misina.jpg" alt="Misina" class="equip-img">
+          </div>
+          <div class="equip-body">
+            <h3 class="equip-name">Misina</h3>
+            <p class="equip-desc">
+              Kamış ile iğne arasındaki bağlantıyı kuran şeffaf veya hafif renkli ip.
+              Monofilament ve örgü (braid) olmak üzere iki temel türü vardır; incelik ve kilo kapasitesi birlikte değerlendirilmelidir.
+            </p>
+            <div class="equip-use">
+              <span class="use-label">Ne İşe Yarar?</span>
+              <p class="use-text">Yemi suya bırakır, balığın tutulmasını sağlar ve avlanma derinliğini belirler.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="equip-card">
+          <div class="equip-image-wrapper">
+            <img src="images/ekipman/igne.jpg" alt="Olta İğnesi" class="equip-img">
+          </div>
+          <div class="equip-body">
+            <h3 class="equip-name">Olta İğnesi</h3>
+            <p class="equip-desc">
+              Yemi tutan ve balığın yakalanmasını sağlayan çengelli metal parça.
+              Boyut, şekil ve kanca açısı avlanan balık türüne göre belirlenir; paslanmaz çelik tercih edilir.
+            </p>
+            <div class="equip-use">
+              <span class="use-label">Ne İşe Yarar?</span>
+              <p class="use-text">Balığın yemi almasıyla birlikte çengeye takılmasını ve kaçmasını önlemeyi sağlar.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Balıkçı Rehberi. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

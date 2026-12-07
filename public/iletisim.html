@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balıkçı Rehberi - İletişim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>if(localStorage.getItem('tema')==='dark'){document.body.classList.add('dark')}</script>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Balıkçı Rehberi</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+        <li><a href="baliklar.html" class="nav-link">Balık Rehberi</a></li>
+        <li><a href="ekipman.html" class="nav-link">Ekipman Rehberi</a></li>
+        <li><a href="iletisim.html" class="nav-link active">İletişim</a></li>
+      </ul>
+      <button id="tema-btn" class="tema-btn">Koyu</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <h1>İletişim</h1>
+        <p>Sorularınız ve önerileriniz için bize ulaşın.</p>
+      </div>
+      <div class="hero-wave">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#f4f8fb"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-wrapper">
+        <form class="contact-form" action="#" method="POST">
+
+          <p id="form-hata" class="form-hata" hidden>Lütfen tüm alanları doldurunuz.</p>
+          <p id="form-basarili" class="form-basarili" hidden>Mesajınız başarıyla gönderildi.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="ad">Ad</label>
+              <input
+                class="form-input"
+                type="text"
+                id="ad"
+                name="ad"
+                placeholder="Adınız"
+                autocomplete="given-name"
+              >
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="soyad">Soyad</label>
+              <input
+                class="form-input"
+                type="text"
+                id="soyad"
+                name="soyad"
+                placeholder="Soyadınız"
+                autocomplete="family-name"
+              >
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="eposta">E-posta</label>
+            <input
+              class="form-input"
+              type="email"
+              id="eposta"
+              name="eposta"
+              placeholder="ornek@eposta.com"
+              autocomplete="email"
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="mesaj">Mesaj</label>
+            <textarea
+              class="form-textarea"
+              id="mesaj"
+              name="mesaj"
+              placeholder="Mesajınızı buraya yazın..."
+            ></textarea>
+          </div>
+
+          <button class="btn-submit" type="submit">Gönder</button>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Balıkçı Rehberi. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
