@@ -197,6 +197,40 @@ img { max-width: 100%; display: block; }
 }
 
 /* =========================================
+   Hero Giriş Animasyonu
+   ========================================= */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-title {
+  animation: fadeSlideUp 0.7s ease both;
+}
+
+.hero-subtitle {
+  animation: fadeSlideUp 0.7s ease 0.15s both;
+}
+
+.hero-buttons {
+  animation: fadeSlideUp 0.7s ease 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title,
+  .hero-subtitle,
+  .hero-buttons {
+    animation: none;
+  }
+}
+
+/* =========================================
    Features Section
    ========================================= */
 .features {
